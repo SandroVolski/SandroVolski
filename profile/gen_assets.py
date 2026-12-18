@@ -50,7 +50,7 @@ def typing(x, y, size=24, fill=TEXT, per=4.2):
             f'<g clip-path="url(#ty{i})">{text(x, y, ph, size, fill, MONO, 500)}</g>'
         )
         curx = ";".join(str(round(x + v + 2, 1)) for v in vals)
-        vis = ";".join("1" if (k >= a - 1e-6 and k <= d + 1e-6) else "0" for k in kt)
+        vis = ";".join("1" if (k >= a - 1e-6 and k < d - 1e-6) else "0" for k in kt)
         curs.append(
             f'<rect y="{y - size + 2}" width="11" height="{size}" fill="{AMBER}" opacity="0">'
             f'<animate attributeName="x" dur="{total}s" repeatCount="indefinite" calcMode="linear" keyTimes="{ks}" values="{curx}"/>'
