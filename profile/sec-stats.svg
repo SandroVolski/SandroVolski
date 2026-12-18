@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 76" width="880" height="76" role="img">
+<title>Atividade</title>
+
+<circle cx="14" cy="38" r="7" fill="#f0a53a"/>
+<circle cx="14" cy="38" r="7" fill="none" stroke="#f0a53a"><animate attributeName="r" values="7;20;20" keyTimes="0;1;1" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;0" keyTimes="0;1;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="42" y="46" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="800" fill="#eaf2ec" text-anchor="start" letter-spacing="-.5">Atividade</text>
+<text x="880" y="44" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="13" font-weight="500" fill="#86a091" text-anchor="end" letter-spacing="1.5">EM NÚMEROS</text>
+<path d="M0 66 Q55 58 110 66 T220 66 T330 66 T440 66 T550 66 T660 66 T770 66 T880 66" fill="none" stroke="#f0a53a" stroke-width="2.5" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" opacity=".85">
+<animate attributeName="stroke-dashoffset" from="1" to="0" dur="1.4s" fill="freeze"/></path>
+<path d="M0 66 Q55 58 110 66 T220 66 T330 66 T440 66 T550 66 T660 66 T770 66 T880 66" fill="none" stroke="#4ade80" stroke-width="1" stroke-opacity=".6" stroke-dasharray="4 14"><animate attributeName="stroke-dashoffset" from="0" to="-36" dur="2s" repeatCount="indefinite"/></path>
+
+</svg>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/header.svg" width="100%" alt="Sandro Volski, Desenvolvedor Full-Stack, com IA aplicada e SaaS em produção" />
+<img src="profile/header.svg" width="100%" alt="Sandro Volski, Desenvolvedor Full-Stack, com IA aplicada. Aberto a oportunidades em Irati, PR." />
 
 <br/>
 
@@ -10,41 +10,42 @@
 
 </div>
 
-## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
+<p align="center"><img src="profile/sec-about.svg" width="880" alt="Sobre mim" /></p>
 
 <p align="center">
-  <img src="profile/about-card.svg" width="880" alt="Desenvolvedor Full-Stack formado em Ciência da Computação, pós-graduado em IA e Cybersecurity. Cria produtos do banco de dados à interface, com IA aplicada, tem SaaS em produção e dá aulas no SENAI." />
+  <img src="profile/about.svg" width="880" alt="Crio produtos do banco de dados à interface, para web e mobile, com IA aplicada. Tenho SaaS em produção e ensino quem está começando na área. Ciência da Computação na Unicentro, pós em IA e em Cybersecurity, docente no SENAI." />
 </p>
 
-## <img src="profile/title-projects.svg" width="880" alt="02 / Produtos" />
+<p align="center"><img src="profile/sec-products.svg" width="880" alt="Produtos" /></p>
 
 <p align="center">
-  <a href="https://musica.autobotize.com"><img src="profile/project-musical.svg" width="49%" alt="Autobotize Gestão Musical" /></a>
-  <img src="profile/project-clinicas.svg" width="49%" alt="Autobotize Gestão de Clínicas" />
-  <a href="https://cardapio.autobotize.com"><img src="profile/project-cardapio.svg" width="49%" alt="Autobotize Cardápio 3D" /></a>
-  <a href="https://tintalandia.autobotize.com"><img src="profile/project-tintalandia.svg" width="49%" alt="Tintalândia" /></a>
-  <img src="profile/project-vita.svg" width="49%" alt="Vita" />
-  <a href="https://github.com/SandroVolski/portfolio-sandro"><img src="profile/project-portfolio.svg" width="49%" alt="Portfólio" /></a>
+  <a href="https://musica.autobotize.com"><img src="profile/prod-musical.svg" width="65%" alt="Autobotize Gestão Musical: confirmação de aula pelo WhatsApp" /></a>
+  <img src="profile/prod-clinicas.svg" width="34%" alt="Autobotize Gestão de Clínicas: agenda, prontuário e financeiro com IA" />
+</p>
+<p align="center">
+  <a href="https://cardapio.autobotize.com"><img src="profile/prod-cardapio.svg" width="32%" alt="Autobotize Cardápio 3D" /></a>
+  <a href="https://tintalandia.autobotize.com"><img src="profile/prod-tintalandia.svg" width="32%" alt="Tintalândia: livros de colorir em PDF" /></a>
+  <img src="profile/prod-vita.svg" width="32%" alt="Vita: rotina e finanças, em construção" />
+</p>
+<p align="center">
+  <a href="https://sandroeduardo.autobotize.com"><img src="profile/prod-portfolio.svg" width="98%" alt="Portfólio com animações na rolagem" /></a>
 </p>
 
 <p align="center"><sub>Os códigos dos produtos são privados. Telas e detalhes em <a href="https://github.com/SandroVolski/autobotize-showcase">autobotize-showcase</a>.</sub></p>
 
-## <img src="profile/title-stack.svg" width="880" alt="03 / Tecnologias" />
+<p align="center"><img src="profile/sec-stack.svg" width="880" alt="Ferramentas" /></p>
 
 <p align="center">
-  <img src="profile/stack.svg" width="880" alt="React, TypeScript, JavaScript, Node.js, Python, PHP, C#, .NET, SQL, PostgreSQL, MySQL, Supabase, Docker, Git, n8n, Tailwind, GSAP e Stripe" />
+  <img src="profile/stack.svg" width="880" alt="Front-end: React, TypeScript, JavaScript, Tailwind, GSAP. Back-end: Node.js, Python, PHP, C#, .NET, APIs REST. Dados e IA: SQL, PostgreSQL, MySQL, Supabase, redes neurais, GANs, n8n. Ferramentas: Git, Docker, Stripe, JWT, Vite." />
 </p>
 
-## <img src="profile/title-stats.svg" width="880" alt="04 / Atividade" />
+<p align="center"><img src="profile/sec-stats.svg" width="880" alt="Atividade" /></p>
 
 <p align="center">
-  <img src="profile/stats.svg" width="880" alt="Estatísticas do GitHub" />
-</p>
-<p align="center">
-  <img src="profile/langs.svg" width="880" alt="Linguagens mais usadas" />
+  <img src="profile/stats.svg" width="880" alt="Linguagens mais usadas nos meus repositórios e números do GitHub" />
 </p>
 
-## <img src="profile/title-contact.svg" width="880" alt="05 / Contato" />
+<p align="center"><img src="profile/sec-contact.svg" width="880" alt="Contato" /></p>
 
 <div align="center">
 
