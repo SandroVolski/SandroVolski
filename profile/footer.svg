@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90" role="img">
+<title>Obrigado pela visita</title>
+
+<rect width="1200" height="90" rx="14" fill="#0a1410" stroke="#24372d"/>
+<rect x="60" y="64" width="0" height="3" rx="1.5" fill="#f0a53a"><animate attributeName="width" values="0;1080;0" keyTimes="0;.5;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="600" y="40" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="600" fill="#eaf2ec" text-anchor="middle" >Obrigado pela visita. Vamos conversar?</text>
+
+</svg>
