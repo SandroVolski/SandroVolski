@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/header.svg?v=2" width="100%" alt="Sandro Volski, Desenvolvedor Full-Stack, com IA aplicada. Aberto a oportunidades em Irati, PR." />
+<img src="profile/header.svg?v=3" width="100%" alt="Sandro Volski, Desenvolvedor Full-Stack, com IA aplicada. Aberto a oportunidades em Irati, PR." />
 
 <br/>
 

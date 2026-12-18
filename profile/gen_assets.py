@@ -109,7 +109,7 @@ def header():
 {tree}
 <rect x="104" y="40" width="0" height="26" rx="13" fill="{GREEN}" fill-opacity=".12" stroke="{GREEN}" stroke-opacity=".5"><animate attributeName="width" from="0" to="304" dur=".7s" begin=".5s" fill="freeze"/></rect>
 <circle cx="122" cy="53" r="4" fill="{GREEN}"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
-<g opacity="0">{text(134, 58, "Aberto a oportunidades · Irati, PR", 12.5, "#bff0cf", MONO, 600)}<animate attributeName="opacity" from="0" to="1" dur=".4s" begin="1s" fill="freeze"/></g>
+<g opacity="0">{text(134, 58, "Aberto a oportunidades · Irati, PR", 12.5, "#bff0cf", MONO, 600, extra='textLength="258" lengthAdjust="spacingAndGlyphs"')}<animate attributeName="opacity" from="0" to="1" dur=".4s" begin="1s" fill="freeze"/></g>
 <g clip-path="url(#rv)">{text(58, 190, "Sandro Volski", 92, "url(#name)", SANS, 800, extra='letter-spacing="-3"')}</g>
 <g opacity="0">{text(60, 232, "Desenvolvedor Full-Stack  ·  IA aplicada", 17, "#cfe3d6", SANS, 500, extra='letter-spacing="1"')}<animate attributeName="opacity" from="0" to="1" dur=".6s" begin="1.2s" fill="freeze"/></g>
 <g opacity="0">{text(60, 262, "Eu construo", 27, TEXT, SANS, 600)}<animate attributeName="opacity" from="0" to="1" dur=".6s" begin="1.4s" fill="freeze"/></g>
